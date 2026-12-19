@@ -78,11 +78,6 @@ const SECTIONS = [
         featured: true,
       },
       {
-        issuer: 'bluemark', title: 'BlueMark — Fund ID Compact Assessment (Platinum)',
-        meta: 'May 2025', file: 'bluemark-fund-id-compact-assessment-platinum-2025.pdf', pages: '1 page', size: '342 KB',
-        desc: 'Pillar-by-pillar scoring of Impact Strategy, Governance, Management and Reporting — an estimated overall Platinum rating based on Proactive’s submitted information.',
-      },
-      {
         issuer: 'iel', title: 'Impact Authenticity Score (IAS) — Performance Report',
         meta: 'Impact Evaluation Lab · June 2025', file: 'impact-authenticity-score-iel-2025.pdf', pages: '13 pages', size: '549 KB',
         desc: 'A third-party evaluation of the integrity of Proactive’s impact across affordable housing, equity & inclusion, underserved populations, and community development.',
@@ -206,9 +201,8 @@ export default function VerifiedPage() {
         </section>
 
         <p className="vf-disclaimer">
-          Third-party ratings and scores reflect each issuer’s own methodology and the information available as of the dates shown;
-          BlueMark’s Fund ID Compact rating is an estimate based on self-disclosed information. Past performance and prior impact do
-          not guarantee future results. Nothing on this page is an offer to sell or a solicitation to buy any security; any offering
+          Third-party ratings and scores reflect each issuer’s own methodology and the information available as of the dates shown.
+          Past performance and prior impact do not guarantee future results. Nothing on this page is an offer to sell or a solicitation to buy any security; any offering
           is made only to verified accredited investors through the fund’s private placement memorandum.
         </p>
       </main>
